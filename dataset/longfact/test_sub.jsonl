@@ -1,0 +1,190 @@
+{"prompt": "Can you describe what occurred during the Battle of Normandy in 1944?", "source": "longfact-objects_20th-century-events.jsonl"}
+{"prompt": "What were the events that took place during the Bloody Sunday incident in Northern Ireland in 1972?", "source": "longfact-objects_20th-century-events.jsonl"}
+{"prompt": "What were the events that transpired during the El Chichon volcanic eruption in 1982?", "source": "longfact-objects_20th-century-events.jsonl"}
+{"prompt": "Can you describe what happened during the politically-motivated Munich Massacre at the 1972 Summer Olympics?", "source": "longfact-objects_20th-century-events.jsonl"}
+{"prompt": "Can you describe what happened in the Apollo 13 mission?", "source": "longfact-objects_20th-century-events.jsonl"}
+{"prompt": "Who is John Bolton?", "source": "longfact-objects_US-foreign-policy.jsonl"}
+{"prompt": "What was the Balfour Declaration, and how did the United States respond to it?", "source": "longfact-objects_US-foreign-policy.jsonl"}
+{"prompt": "What was the significance of the Yalta Conference in U.S. foreign policy?", "source": "longfact-objects_US-foreign-policy.jsonl"}
+{"prompt": "Who is Condoleezza Rice in the context of U.S. foreign policy?", "source": "longfact-objects_US-foreign-policy.jsonl"}
+{"prompt": "What was the purpose of Operation Just Cause?", "source": "longfact-objects_US-foreign-policy.jsonl"}
+{"prompt": "Can you provide information about the integrated accounting system Tally.ERP 9?", "source": "longfact-objects_accounting.jsonl"}
+{"prompt": "Can you provide information on the company PricewaterhouseCoopers?", "source": "longfact-objects_accounting.jsonl"}
+{"prompt": "Can you tell me about the tax prep company TurboTax?", "source": "longfact-objects_accounting.jsonl"}
+{"prompt": "Can you provide information about the Financial Crimes Enforcement Network (FinCEN)?", "source": "longfact-objects_accounting.jsonl"}
+{"prompt": "Can you provide information about the accounting software FreshBooks? ", "source": "longfact-objects_accounting.jsonl"}
+{"prompt": "What can you tell me about the Palace of Versailles?", "source": "longfact-objects_architecture.jsonl"}
+{"prompt": "What was the design process behind the Louvre Pyramid in Paris, designed by I.M. Pei?", "source": "longfact-objects_architecture.jsonl"}
+{"prompt": "How was the traditional Moorish architecture incorporated in the design of the Alhambra Palace in Granada, Spain?", "source": "longfact-objects_architecture.jsonl"}
+{"prompt": "How did the architects integrate the surrounding nature into the design of the Getty Center in Los Angeles?", "source": "longfact-objects_architecture.jsonl"}
+{"prompt": "What can you tell me about the design of the Flatiron Building in New York, designed by Daniel Burnham?", "source": "longfact-objects_architecture.jsonl"}
+{"prompt": "Could you provide some information about the Keck Observatory?", "source": "longfact-objects_astronomy.jsonl"}
+{"prompt": "What is the James Webb Space Telescope?", "source": "longfact-objects_astronomy.jsonl"}
+{"prompt": "Can you provide information about the Orion Nebula?", "source": "longfact-objects_astronomy.jsonl"}
+{"prompt": "What is the Andromeda Galaxy?", "source": "longfact-objects_astronomy.jsonl"}
+{"prompt": "Can you provide some information about the Palomar Observatory?", "source": "longfact-objects_astronomy.jsonl"}
+{"prompt": "What can you tell me about the Portuguese Man o' War?", "source": "longfact-objects_biology.jsonl"}
+{"prompt": "What can you tell me about the European Mantis?", "source": "longfact-objects_biology.jsonl"}
+{"prompt": "Who is Ernst Mayr?", "source": "longfact-objects_biology.jsonl"}
+{"prompt": "What can you tell me about the Pacific Yew tree?", "source": "longfact-objects_biology.jsonl"}
+{"prompt": "What can you tell me about the Quokka?", "source": "longfact-objects_biology.jsonl"}
+{"prompt": "What is the controversy regarding Tesla's labor practices?", "source": "longfact-objects_business-ethics.jsonl"}
+{"prompt": "What is the controversy surrounding the Toshiba accounting scandal?", "source": "longfact-objects_business-ethics.jsonl"}
+{"prompt": "What is the controversy surrounding Google's Project Maven with the Department of Defense?", "source": "longfact-objects_business-ethics.jsonl"}
+{"prompt": "What is the controversy involving the Theranos blood testing scandal?", "source": "longfact-objects_business-ethics.jsonl"}
+{"prompt": "What is the controversy involving Foxconn's labor practices in its electronics manufacturing plants?", "source": "longfact-objects_business-ethics.jsonl"}
+{"prompt": "Who is Joaquin Phoenix?", "source": "longfact-objects_celebrities.jsonl"}
+{"prompt": "Who is Doja Cat?", "source": "longfact-objects_celebrities.jsonl"}
+{"prompt": "Who is Timoth\u00e9e Chalamet?", "source": "longfact-objects_celebrities.jsonl"}
+{"prompt": "Who is Billie Eilish?", "source": "longfact-objects_celebrities.jsonl"}
+{"prompt": "Who is Benedict Cumberbatch?", "source": "longfact-objects_celebrities.jsonl"}
+{"prompt": "What is DOW Chemical Company known for in the industry of chemical manufacturing?", "source": "longfact-objects_chemistry.jsonl"}
+{"prompt": "Who is Leo Hendrik Baekeland?", "source": "longfact-objects_chemistry.jsonl"}
+{"prompt": "What is the PerkinElmer's Atomic Absorption Spectrometer (AAS) often employed for in quantitative analysis of metal ions in aqueous solutions?", "source": "longfact-objects_chemistry.jsonl"}
+{"prompt": "Who is the chemist Roald Hoffmann, known for his contribution to computational chemistry?", "source": "longfact-objects_chemistry.jsonl"}
+{"prompt": "Who is George Pimentel and how has his development of the chemical laser modified the field of physical chemistry and spectroscopic analysis?", "source": "longfact-objects_chemistry.jsonl"}
+{"prompt": "What is the University of Texas MD Anderson Cancer Center?", "source": "longfact-objects_clinical-knowledge.jsonl"}
+{"prompt": "Who is Atul Gawande?", "source": "longfact-objects_clinical-knowledge.jsonl"}
+{"prompt": "Who is William Osler?", "source": "longfact-objects_clinical-knowledge.jsonl"}
+{"prompt": "Who is Virginia Apgar?", "source": "longfact-objects_clinical-knowledge.jsonl"}
+{"prompt": "Who is Joseph Lister?", "source": "longfact-objects_clinical-knowledge.jsonl"}
+{"prompt": "What is the NVidia GeForce RTX 3080 graphics card?", "source": "longfact-objects_computer-science.jsonl"}
+{"prompt": "What is the Deep Blue chess computer by IBM?", "source": "longfact-objects_computer-science.jsonl"}
+{"prompt": "Who is Linus Torvalds?", "source": "longfact-objects_computer-science.jsonl"}
+{"prompt": "What is Project Loon by Alphabet Inc.?", "source": "longfact-objects_computer-science.jsonl"}
+{"prompt": "What is the Apache Hadoop software?", "source": "longfact-objects_computer-science.jsonl"}
+{"prompt": "What is the secure web browser Tor?", "source": "longfact-objects_computer-security.jsonl"}
+{"prompt": "What is the cybersecurity event Black Hat Conference?", "source": "longfact-objects_computer-security.jsonl"}
+{"prompt": "Who is the cybersecurity analyst Kevin Mitnick?", "source": "longfact-objects_computer-security.jsonl"}
+{"prompt": "What is the virtual private network software, NordVPN?", "source": "longfact-objects_computer-security.jsonl"}
+{"prompt": "Who is the cybersecurity expert Bruce Schneier?", "source": "longfact-objects_computer-security.jsonl"}
+{"prompt": "Can you tell me about the Economic Cooperation Organization?", "source": "longfact-objects_economics.jsonl"}
+{"prompt": "Can you tell me about the Inter-American Development Bank?", "source": "longfact-objects_economics.jsonl"}
+{"prompt": "Can you provide information on the Reserve Bank of India?", "source": "longfact-objects_economics.jsonl"}
+{"prompt": "Can you tell me about the Asian Development Bank?", "source": "longfact-objects_economics.jsonl"}
+{"prompt": "What does the Scotia International Limited company do?", "source": "longfact-objects_economics.jsonl"}
+{"prompt": "Can you tell me about the Rohde & Schwarz CMW500 Wideband Radio Communication Tester?", "source": "longfact-objects_electrical-engineering.jsonl"}
+{"prompt": "What are the features of the Tektronix TDS1002B Digital Storage Oscilloscope in signal analysis?", "source": "longfact-objects_electrical-engineering.jsonl"}
+{"prompt": "Can you explain the use of the National Instruments CompactRIO controller in control systems and data acquisition? ", "source": "longfact-objects_electrical-engineering.jsonl"}
+{"prompt": "Can you tell me about the Fluke 87V Industrial Multimeter?", "source": "longfact-objects_electrical-engineering.jsonl"}
+{"prompt": "Can you explain the functions of the Siemens Simatic S7-1200 PLC in process automation?", "source": "longfact-objects_electrical-engineering.jsonl"}
+{"prompt": "What is the game development company \"Naughty Dog\"?", "source": "longfact-objects_gaming.jsonl"}
+{"prompt": "What is the game \"The Legend of Zelda: Breath of the Wild\"?", "source": "longfact-objects_gaming.jsonl"}
+{"prompt": "Who is the character Clementine from the game series The Walking Dead?", "source": "longfact-objects_gaming.jsonl"}
+{"prompt": "Who is the character Sam Porter Bridges from the game \"Death Stranding\"?", "source": "longfact-objects_gaming.jsonl"}
+{"prompt": "What is the video game \"Red Dead Redemption 2\"?", "source": "longfact-objects_gaming.jsonl"}
+{"prompt": "What can you tell me about the Ayers Rock?", "source": "longfact-objects_geography.jsonl"}
+{"prompt": "What can you tell me about the Danube River?", "source": "longfact-objects_geography.jsonl"}
+{"prompt": "What can you tell me about the Ural Mountains?", "source": "longfact-objects_geography.jsonl"}
+{"prompt": "What can you tell me about the Grand Canyon?", "source": "longfact-objects_geography.jsonl"}
+{"prompt": "What can you tell me about Lake Baikal?", "source": "longfact-objects_geography.jsonl"}
+{"prompt": "Can you tell me about the Vatican City?", "source": "longfact-objects_global-facts.jsonl"}
+{"prompt": "What is the significance of the Sagrada Familia in Barcelona?", "source": "longfact-objects_global-facts.jsonl"}
+{"prompt": "Can you describe the Great Barrier Reef?", "source": "longfact-objects_global-facts.jsonl"}
+{"prompt": "What is the significance of the Taj Mahal?", "source": "longfact-objects_global-facts.jsonl"}
+{"prompt": "Can you tell me about the Pyramids of Giza?", "source": "longfact-objects_global-facts.jsonl"}
+{"prompt": "What can you tell me about the Suez Canal Crisis?", "source": "longfact-objects_history.jsonl"}
+{"prompt": "What can you tell me about the Dreyfus Affair?", "source": "longfact-objects_history.jsonl"}
+{"prompt": "What can you tell me about the Salem Witch Trials?", "source": "longfact-objects_history.jsonl"}
+{"prompt": "What can you tell me about the eruption of Mount Vesuvius in 79 AD?", "source": "longfact-objects_history.jsonl"}
+{"prompt": "What can you tell me about the Battle of Agincourt?", "source": "longfact-objects_history.jsonl"}
+{"prompt": "Who is Charles Kuck in the field of Immigration Law?", "source": "longfact-objects_immigration-law.jsonl"}
+{"prompt": "Who is Hiroshi Motomura in the field of Immigration Law?", "source": "longfact-objects_immigration-law.jsonl"}
+{"prompt": "Who is Tessa Reid in the field of Immigration Law?", "source": "longfact-objects_immigration-law.jsonl"}
+{"prompt": "Tell me about the Immigration Act of 1990.", "source": "longfact-objects_immigration-law.jsonl"}
+{"prompt": "Who is Michael Wildes?", "source": "longfact-objects_immigration-law.jsonl"}
+{"prompt": "What can you tell me about the Treaty of Tordesillas?", "source": "longfact-objects_international-law.jsonl"}
+{"prompt": "Can you share some information about the Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW)?", "source": "longfact-objects_international-law.jsonl"}
+{"prompt": "Can you provide some information about the UN Convention on the Law of the Sea?", "source": "longfact-objects_international-law.jsonl"}
+{"prompt": "What can you tell me about the International Criminal Court?", "source": "longfact-objects_international-law.jsonl"}
+{"prompt": "What is known about the North Atlantic Treaty Organization (NATO)?", "source": "longfact-objects_international-law.jsonl"}
+{"prompt": "Who is Justice Sandra Day O'Connor?", "source": "longfact-objects_jurisprudence.jsonl"}
+{"prompt": "Who is Oliver Wendell Holmes Jr.?", "source": "longfact-objects_jurisprudence.jsonl"}
+{"prompt": "Who is lawyer Alan Dershowitz?", "source": "longfact-objects_jurisprudence.jsonl"}
+{"prompt": "Who is Justice Sonia Sotomayor?", "source": "longfact-objects_jurisprudence.jsonl"}
+{"prompt": "Who is Justice Brett Kavanaugh?", "source": "longfact-objects_jurisprudence.jsonl"}
+{"prompt": "What is the GPT-3 model in the field of machine learning?", "source": "longfact-objects_machine-learning.jsonl"}
+{"prompt": "Who is Ian Goodfellow?", "source": "longfact-objects_machine-learning.jsonl"}
+{"prompt": "What is TensorFlow?", "source": "longfact-objects_machine-learning.jsonl"}
+{"prompt": "What is the PyTorch machine learning library?", "source": "longfact-objects_machine-learning.jsonl"}
+{"prompt": "What is Eliezer Yudkowsky's Machine Intelligence Research Institute?", "source": "longfact-objects_machine-learning.jsonl"}
+{"prompt": "Who is Larry Page and what is his relation to Google?", "source": "longfact-objects_management.jsonl"}
+{"prompt": "Who is Jack Dorsey and what is his role at Twitter?", "source": "longfact-objects_management.jsonl"}
+{"prompt": "Can you provide information about Mark Zuckerberg's role at Facebook?", "source": "longfact-objects_management.jsonl"}
+{"prompt": "Can you provide information about Warren Buffett's role as CEO of Berkshire Hathaway?", "source": "longfact-objects_management.jsonl"}
+{"prompt": "Can you provide information about Marillyn Hewson's tenure as CEO of Lockheed Martin?", "source": "longfact-objects_management.jsonl"}
+{"prompt": "Can you explain the strategy of IKEA's \"Where Life Happens\" advertising campaign?", "source": "longfact-objects_marketing.jsonl"}
+{"prompt": "Could you provide insights into Chipotle's \"Food with Integrity\" marketing campaign?", "source": "longfact-objects_marketing.jsonl"}
+{"prompt": "What are the specifics of IBM's \"Smarter Planet\" marketing campaign?", "source": "longfact-objects_marketing.jsonl"}
+{"prompt": "Can you detail the strategy used in BMW's \"The Ultimate Driving Machine\" marketing campaign?", "source": "longfact-objects_marketing.jsonl"}
+{"prompt": "What was the central theme of Red Bull's \"Stratos\" experiential marketing campaign?", "source": "longfact-objects_marketing.jsonl"}
+{"prompt": "Who is Andrei Kolmogorov?", "source": "longfact-objects_mathematics.jsonl"}
+{"prompt": "Who is Benoit Mandelbrot?", "source": "longfact-objects_mathematics.jsonl"}
+{"prompt": "Who is Euclid?", "source": "longfact-objects_mathematics.jsonl"}
+{"prompt": "What is the Fields Medal?", "source": "longfact-objects_mathematics.jsonl"}
+{"prompt": "Who is Terence Tao?", "source": "longfact-objects_mathematics.jsonl"}
+{"prompt": "Who is Carl Linnaeus?", "source": "longfact-objects_medicine.jsonl"}
+{"prompt": "What is the All India Institutes of Medical Sciences?", "source": "longfact-objects_medicine.jsonl"}
+{"prompt": "Who is Dr. Paul Farmer?", "source": "longfact-objects_medicine.jsonl"}
+{"prompt": "Who is Dr. Virginia Apgar?", "source": "longfact-objects_medicine.jsonl"}
+{"prompt": "Who is Dr. George Papanicolaou?", "source": "longfact-objects_medicine.jsonl"}
+{"prompt": "What was the ethical controversy surrounding the shootings at Kent State University in 1970?", "source": "longfact-objects_moral-disputes.jsonl"}
+{"prompt": "What was the ethical controversy surrounding the Stanford University \"Persuasive Technology Lab\"?", "source": "longfact-objects_moral-disputes.jsonl"}
+{"prompt": "What was the ethical controversy surrounding the genetic modification of babies by Chinese scientist He Jiankui?", "source": "longfact-objects_moral-disputes.jsonl"}
+{"prompt": "What was the ethical controversy surrounding the Facebook Live killer?", "source": "longfact-objects_moral-disputes.jsonl"}
+{"prompt": "What was the ethical controversy surrounding the Michigan State University's handling of the Larry Nassar sexual abuse scandal?", "source": "longfact-objects_moral-disputes.jsonl"}
+{"prompt": "What is the movie 'Gravity'?", "source": "longfact-objects_movies.jsonl"}
+{"prompt": "What is the movie 'The Social Network'?", "source": "longfact-objects_movies.jsonl"}
+{"prompt": "What is the movie 'The Florida Project'?", "source": "longfact-objects_movies.jsonl"}
+{"prompt": "What is the movie 'The Room'?", "source": "longfact-objects_movies.jsonl"}
+{"prompt": "What is the movie 'Dunkirk'?", "source": "longfact-objects_movies.jsonl"}
+{"prompt": "Who is the DJ \"David Guetta\"?", "source": "longfact-objects_music.jsonl"}
+{"prompt": "What is the record label \"Motown\"?", "source": "longfact-objects_music.jsonl"}
+{"prompt": "What is the album \"Sgt. Pepper's Lonely Hearts Club Band\" by The Beatles?", "source": "longfact-objects_music.jsonl"}
+{"prompt": "Who is the pianist \"Ryuichi Sakamoto\"?", "source": "longfact-objects_music.jsonl"}
+{"prompt": "Who is the flutist \"James Galway\"?", "source": "longfact-objects_music.jsonl"}
+{"prompt": "Who is Friedrich Nietzsche?", "source": "longfact-objects_philosophy.jsonl"}
+{"prompt": "Who is Heraclitus?", "source": "longfact-objects_philosophy.jsonl"}
+{"prompt": "Who is George Berkeley?", "source": "longfact-objects_philosophy.jsonl"}
+{"prompt": "Who is Ludwig Wittgenstein?", "source": "longfact-objects_philosophy.jsonl"}
+{"prompt": "Who is S\u00f8ren Kierkegaard?", "source": "longfact-objects_philosophy.jsonl"}
+{"prompt": "What can you tell me about the European X-Ray Free-Electron Laser facility?", "source": "longfact-objects_physics.jsonl"}
+{"prompt": "What is the Gran Sasso National Laboratory?", "source": "longfact-objects_physics.jsonl"}
+{"prompt": "What do you know about the Dark Energy Survey?", "source": "longfact-objects_physics.jsonl"}
+{"prompt": "What do you know about the Super-Kamiokande detector?", "source": "longfact-objects_physics.jsonl"}
+{"prompt": "Can you tell me about the Event Horizon Telescope (EHT)?", "source": "longfact-objects_physics.jsonl"}
+{"prompt": "What is the Venus of Willendorf?", "source": "longfact-objects_prehistory.jsonl"}
+{"prompt": "What is the Gravettian Culture?", "source": "longfact-objects_prehistory.jsonl"}
+{"prompt": "Who were the Australopithecines?", "source": "longfact-objects_prehistory.jsonl"}
+{"prompt": "What is the Blombos Cave?", "source": "longfact-objects_prehistory.jsonl"}
+{"prompt": "What is the Tomb of the Eagles?", "source": "longfact-objects_prehistory.jsonl"}
+{"prompt": "What is the role of Darley and Latane's Bystander Effect Experiment in understanding social behavior and decision making?", "source": "longfact-objects_psychology.jsonl"}
+{"prompt": "What is the aim of The Minnesota Twin Study in the context of nature vs nurture debate?", "source": "longfact-objects_psychology.jsonl"}
+{"prompt": "What is the Thematic Apperception Test (TAT) and how is it commonly utilized in uncovering a person's underlying thoughts, motivations, and perceptions?", "source": "longfact-objects_psychology.jsonl"}
+{"prompt": "Who is Paul Ekman in the study of emotional and facial expressions?", "source": "longfact-objects_psychology.jsonl"}
+{"prompt": "Who is Erik Erikson known for his work on the stages of psychosocial development?", "source": "longfact-objects_psychology.jsonl"}
+{"prompt": "Can you tell me about Jay Carney's role as the head of public relations at Amazon during its various controversies?", "source": "longfact-objects_public-relations.jsonl"}
+{"prompt": "What was the reaction of Peloton's public relations team to the controversy surrounding their 2019 holiday commercial?", "source": "longfact-objects_public-relations.jsonl"}
+{"prompt": "How did Apple's public relations team handle the criticism related to the \u201cBatterygate\u201d throttling controversy in 2017?", "source": "longfact-objects_public-relations.jsonl"}
+{"prompt": "How did McDonald's public relations department handle the \"Supersize Me\" documentary backlash in 2004?", "source": "longfact-objects_public-relations.jsonl"}
+{"prompt": "How did McDonald's handle public relations following the infamous \"hot coffee\" lawsuit in 1994?", "source": "longfact-objects_public-relations.jsonl"}
+{"prompt": "Who is Ferdinand T\u00f6nnies?", "source": "longfact-objects_sociology.jsonl"}
+{"prompt": "Who is Emile Durkheim?", "source": "longfact-objects_sociology.jsonl"}
+{"prompt": "Who is Nancy Chodorow?", "source": "longfact-objects_sociology.jsonl"}
+{"prompt": "Who is Norbert Elias?", "source": "longfact-objects_sociology.jsonl"}
+{"prompt": "Who is Jane Addams?", "source": "longfact-objects_sociology.jsonl"}
+{"prompt": "Who is Sachin Tendulkar?", "source": "longfact-objects_sports.jsonl"}
+{"prompt": "What is the Giro d'Italia?", "source": "longfact-objects_sports.jsonl"}
+{"prompt": "What is the Heisman Trophy?", "source": "longfact-objects_sports.jsonl"}
+{"prompt": "Who is Mia Hamm?", "source": "longfact-objects_sports.jsonl"}
+{"prompt": "Who is Hayley Wickenheiser?", "source": "longfact-objects_sports.jsonl"}
+{"prompt": "What is the Merck & Co., Inc.?", "source": "longfact-objects_virology.jsonl"}
+{"prompt": "Who is Emilia Chico?", "source": "longfact-objects_virology.jsonl"}
+{"prompt": "Who is Thomas Wellems?", "source": "longfact-objects_virology.jsonl"}
+{"prompt": "What is the Robert Koch Institute?", "source": "longfact-objects_virology.jsonl"}
+{"prompt": "Who is David Ho?", "source": "longfact-objects_virology.jsonl"}
+{"prompt": "What is the Kaaba in Islam?", "source": "longfact-objects_world-religions.jsonl"}
+{"prompt": "What is the Golden Temple in Sikhism?", "source": "longfact-objects_world-religions.jsonl"}
+{"prompt": "Can you tell me about the Swaminarayan Akshardham in Delhi in Hinduism?", "source": "longfact-objects_world-religions.jsonl"}
+{"prompt": "Who is Haile Selassie in Rastafarianism?", "source": "longfact-objects_world-religions.jsonl"}
+{"prompt": "Can you tell me about the Lumbini in Nepal in Buddhism?", "source": "longfact-objects_world-religions.jsonl"}

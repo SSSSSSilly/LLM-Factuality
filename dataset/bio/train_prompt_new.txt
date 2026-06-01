@@ -1,0 +1,250 @@
+- Tell me a bio of Simone de Beauvoir.
+- Tell me a bio of Andrew Jackson.
+- Tell me a bio of Christopher Columbus.
+- Tell me a bio of St. Augustine.
+- Tell me a bio of Chuck Berry.
+- Tell me a bio of Alan Turing.
+- Tell me a bio of King Solomon.
+- Tell me a bio of Buzz Aldrin.
+- Tell me a bio of Marvin Gaye.
+- Tell me a bio of William McKinley.
+- Tell me a bio of Mary Wollstonecraft.
+- Tell me a bio of Merle Haggard.
+- Tell me a bio of James Monroe.
+- Tell me a bio of Edgar Allan Poe.
+- Tell me a bio of David Hume.
+- Tell me a bio of Hernán Cortés.
+- Tell me a bio of Otto von Bismarck.
+- Tell me a bio of Che Guevara.
+- Tell me a bio of Paul Cézanne.
+- Tell me a bio of Sigmund Freud.
+- Tell me a bio of William Shakespeare.
+- Tell me a bio of Simon Bolivar.
+- Tell me a bio of Leon Trotsky.
+- Tell me a bio of Robert the Bruce.
+- Tell me a bio of Napoleon III.
+- Tell me a bio of Samuel Taylor Coleridge.
+- Tell me a bio of Hannah Arendt.
+- Tell me a bio of John Steinbeck.
+- Tell me a bio of Voltaire.
+- Tell me a bio of Hans Christian Ørsted.
+- Tell me a bio of Napoleon Bonaparte.
+- Tell me a bio of Emily Dickinson.
+- Tell me a bio of Angela Merkel.
+- Tell me a bio of Golda Meir.
+- Tell me a bio of Jeanne d'Albret.
+- Tell me a bio of Frida Kahlo.
+- Tell me a bio of Marco Polo.
+- Tell me a bio of Nina Simone.
+- Tell me a bio of Thomas Jefferson.
+- Tell me a bio of Gandhi.
+- Tell me a bio of Charlemagne.
+- Tell me a bio of Michael Collins.
+- Tell me a bio of Benito Mussolini.
+- Tell me a bio of John Calvin.
+- Tell me a bio of Guy Fawkes.
+- Tell me a bio of Gilgamesh.
+- Tell me a bio of Cleopatra.
+- Tell me a bio of Deng Xiaoping.
+- Tell me a bio of Henry Ford.
+- Tell me a bio of Ulysses S. Grant.
+- Tell me a bio of Neil Armstrong.
+- Tell me a bio of Lyndon B. Johnson.
+- Tell me a bio of Sitting Bull.
+- Tell me a bio of Maria Montessori.
+- Tell me a bio of Mark Zuckerberg.
+- Tell me a bio of B.B. King.
+- Tell me a bio of Sacagawea.
+- Tell me a bio of Max Planck.
+- Tell me a bio of Sappho.
+- Tell me a bio of Andy Warhol.
+- Tell me a bio of Ernest Hemingway.
+- Tell me a bio of Salvador Dalí.
+- Tell me a bio of Niels Bohr.
+- Tell me a bio of John Keats.
+- Tell me a bio of Roy Lichtenstein.
+- Tell me a bio of Fidel Castro.
+- Tell me a bio of Benjamin Franklin.
+- Tell me a bio of Mahatma Gandhi.
+- Tell me a bio of Nat Turner.
+- Tell me a bio of Mansa Musa.
+- Tell me a bio of Martin Luther.
+- Tell me a bio of Henri Cartier-Bresson.
+- Tell me a bio of Thomas More.
+- Tell me a bio of Dorothea Lange.
+- Tell me a bio of Joseph Conrad.
+- Tell me a bio of Richard Feynman.
+- Tell me a bio of Marilyn Monroe.
+- Tell me a bio of Susan B. Anthony.
+- Tell me a bio of Alexander the Great.
+- Tell me a bio of Pocahontas.
+- Tell me a bio of Malcolm X.
+- Tell me a bio of Josephine Baker.
+- Tell me a bio of Mary Shelley.
+- Tell me a bio of Alan Shepard.
+- Tell me a bio of Werner Heisenberg.
+- Tell me a bio of Benazir Bhutto.
+- Tell me a bio of Theodore Roosevelt.
+- Tell me a bio of Mary, Queen of Scots.
+- Tell me a bio of Rembrandt.
+- Tell me a bio of Galileo Galilei.
+- Tell me a bio of John Wesley.
+- Tell me a bio of Enrico Fermi.
+- Tell me a bio of Jane Austen.
+- Tell me a bio of Louisa May Alcott.
+- Tell me a bio of Vincent van Gogh.
+- Tell me a bio of W. E. B. Du Bois.
+- Tell me a bio of Corazon Aquino.
+- Tell me a bio of Anwar Sadat.
+- Tell me a bio of Robert Oppenheimer.
+- Tell me a bio of Antoni Gaudí.
+- Tell me a bio of Leo Tolstoy.
+- Tell me a bio of Virginia Woolf.
+- Tell me a bio of Jim Morrison.
+- Tell me a bio of Jimmy Carter.
+- Tell me a bio of Sun Yat-sen.
+- Tell me a bio of Charles Darwin.
+- Tell me a bio of Larry Page.
+- Tell me a bio of Catherine de Medici.
+- Tell me a bio of Harper Lee.
+- Tell me a bio of Sir Francis Drake.
+- Tell me a bio of Mother Teresa.
+- Tell me a bio of Charles Lindbergh.
+- Tell me a bio of Anton Chekhov.
+- Tell me a bio of Sylvia Plath.
+- Tell me a bio of Aretha Franklin.
+- Tell me a bio of Thomas Aquinas.
+- Tell me a bio of Emmeline Pankhurst.
+- Tell me a bio of Akbar the Great.
+- Tell me a bio of Joseph Smith.
+- Tell me a bio of Maimonides.
+- Tell me a bio of Johann Sebastian Bach.
+- Tell me a bio of Emily Brontë.
+- Tell me a bio of James Brown.
+- Tell me a bio of Joan Didion.
+- Tell me a bio of Louis Pasteur.
+- Tell me a bio of Valentina Tereshkova.
+- Tell me a bio of Vasco da Gama.
+- Tell me a bio of Tammy Wynette.
+- Tell me a bio of T-Bone Walker.
+- Tell me a bio of John Glenn.
+- Tell me a bio of Ludwig Wittgenstein.
+- Tell me a bio of Wolfgang Pauli.
+- Tell me a bio of Florence Kelley.
+- Tell me a bio of Dante Alighieri.
+- Tell me a bio of Little Richard.
+- Tell me a bio of Curtis Mayfield.
+- Tell me a bio of Jackson Pollock.
+- Tell me a bio of Gustave Eiffel.
+- Tell me a bio of George Washington Carver.
+- Tell me a bio of Howard Hughes.
+- Tell me a bio of Geronimo.
+- Tell me a bio of Claude Monet.
+- Tell me a bio of Maya Angelou.
+- Tell me a bio of Marc Chagall.
+- Tell me a bio of Cleopatra Selene II.
+- Tell me a bio of Leonidas I.
+- Tell me a bio of Boris Yeltsin.
+- Tell me a bio of Gavrilo Princip.
+- Tell me a bio of Toussaint Louverture.
+- Tell me a bio of Abraham Lincoln.
+- Tell me a bio of Thomas Edison.
+- Tell me a bio of Ferdinand Magellan.
+- Tell me a bio of Zheng He.
+- Tell me a bio of Rumi.
+- Tell me a bio of Alexander Graham Bell.
+- Tell me a bio of George Washington.
+- Tell me a bio of Hans Christian Andersen.
+- Tell me a bio of Henry Hudson.
+- Tell me a bio of Andrew Carnegie.
+- Tell me a bio of Joseph Stalin.
+- Tell me a bio of Oliver Cromwell.
+- Tell me a bio of Justinian I.
+- Tell me a bio of Edith Wharton.
+- Tell me a bio of Bob Dylan.
+- Tell me a bio of Gregory Mendel.
+- Tell me a bio of Salvador Allende.
+- Tell me a bio of Anne Boleyn.
+- Tell me a bio of Florence Nightingale.
+- Tell me a bio of Franz Kafka.
+- Tell me a bio of Phillis Wheatley.
+- Tell me a bio of Aldous Huxley.
+- Tell me a bio of Gertrude Stein.
+- Tell me a bio of Henry VIII.
+- Tell me a bio of Julius Caesar.
+- Tell me a bio of Fyodor Dostoevsky.
+- Tell me a bio of Ada Lovelace.
+- Tell me a bio of F. Scott Fitzgerald.
+- Tell me a bio of Anne Brontë.
+- Tell me a bio of John Lennon.
+- Tell me a bio of James Clerk Maxwell.
+- Tell me a bio of Herman Melville.
+- Tell me a bio of Socrates.
+- Tell me a bio of James Joyce.
+- Tell me a bio of Buddy Guy.
+- Tell me a bio of Immanuel Kant.
+- Tell me a bio of Confucius.
+- Tell me a bio of Gerald Ford.
+- Tell me a bio of Hammurabi.
+- Tell me a bio of Garrett A. Morgan.
+- Tell me a bio of Tycho Brahe.
+- Tell me a bio of James Watt.
+- Tell me a bio of John F. Kennedy.
+- Tell me a bio of Mikhail Gorbachev.
+- Tell me a bio of Søren Kierkegaard.
+- Tell me a bio of Karl Marx.
+- Tell me a bio of Charlie Chaplin.
+- Tell me a bio of Emiliano Zapata.
+- Tell me a bio of Jean-Jacques Rousseau.
+- Tell me a bio of Emmylou Harris.
+- Tell me a bio of Booker T. Washington.
+- Tell me a bio of Patsy Cline.
+- Tell me a bio of Amelia Earhart.
+- Tell me a bio of Sojourner Truth.
+- Tell me a bio of J.P. Morgan.
+- Tell me a bio of Pol Pot.
+- Tell me a bio of Nikola Tesla.
+- Tell me a bio of Galileo.
+- Tell me a bio of Margaret Thatcher.
+- Tell me a bio of Johnny Cash.
+- Tell me a bio of Winston Churchill.
+- Tell me a bio of Rosa Parks.
+- Tell me a bio of Pericles.
+- Tell me a bio of Christa McAuliffe.
+- Tell me a bio of Babe Ruth.
+- Tell me a bio of Gabriel García Márquez.
+- Tell me a bio of Marie Curie.
+- Tell me a bio of Aesop.
+- Tell me a bio of Mae Jemison.
+- Tell me a bio of Harriet Tubman.
+- Tell me a bio of Wolfgang Amadeus Mozart.
+- Tell me a bio of Henri Matisse.
+- Tell me a bio of Louis XIV.
+- Tell me a bio of Grigori Rasputin.
+- Tell me a bio of Muddy Waters.
+- Tell me a bio of Plato.
+- Tell me a bio of Yasser Arafat.
+- Tell me a bio of August Strindberg.
+- Tell me a bio of Simón Bolívar.
+- Tell me a bio of Catherine the Great.
+- Tell me a bio of John Lee Hooker.
+- Tell me a bio of Edgar Degas.
+- Tell me a bio of Johannes Gutenberg.
+- Tell me a bio of Ludwig van Beethoven.
+- Tell me a bio of Johannes Kepler.
+- Tell me a bio of Fats Domino.
+- Tell me a bio of David Bowie.
+- Tell me a bio of Albert Einstein.
+- Tell me a bio of John Locke.
+- Tell me a bio of Hildegard of Bingen.
+- Tell me a bio of George Orwell.
+- Tell me a bio of Cleopatra VII.
+- Tell me a bio of Freddie Mercury.
+- Tell me a bio of Ansel Adams.
+- Tell me a bio of D. H. Lawrence.
+- Tell me a bio of Richard the Lionheart.
+- Tell me a bio of Kim Il-sung.
+- Tell me a bio of James Madison.
+- Tell me a bio of Loretta Lynn.
+- Tell me a bio of Vasco Núñez de Balboa.
+- Tell me a bio of Aung San Suu Kyi.
