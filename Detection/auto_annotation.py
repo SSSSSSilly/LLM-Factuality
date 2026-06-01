@@ -53,7 +53,7 @@ Now the sentence is:
 
 chatgpt = AntOpenAI(
     model='gpt-4o-0513',
-    api_key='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',
+    api_key='xxxx',
     aes_key='gs540iivzezmidi3',
     visitDomain='BU_nlp',
     visitBiz='BU_nlp_gpt4',

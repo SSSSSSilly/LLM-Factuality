@@ -103,7 +103,7 @@ Now the information is:
 
 chatgpt = AntOpenAI(
     model = 'gpt-4o',
-    api_key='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',
+    api_key='xxxxx',
     aes_key='gs540iivzezmidi3',
     visitDomain = 'BU_nlp',
     visitBiz = 'BU_nlp_gpt4',
